@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Input to Array</title>
+    <p>Please add each number one at a time. For example, type 10 and click Add Item, then type 20 and click Add Item again. When you’re finished adding numbers, click Sum Up the Array to calculate the total.</p>
+</head>
+<body>
+    <!-- A place to enter the numbers into Array-->
+    <form id="myForm">
+        <label for="itemInput">Enter an item:</label>
+        <input type="text" id="itemInput">
+        <button type="button" onclick="addItemToArray()">Add Item</button>
+        <button type="button" onclick="sumUpArray()">Sum up the array </button>
+    </form>
+    <!--adding numbers to keep track on what was added into the array-->
+    <h3>Items in the Array:</h3>
+    <ul id="myList">
+        <!--List items will be added here-->
+    </ul>
+    <!--Indicating the Sum once Sum up button executed-->
+    <h1 id="suming">"The sum of the Array is"</h1>
+    <script src="script.js"></script>
+</body>
+</html>
